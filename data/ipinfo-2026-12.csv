@@ -1,0 +1,7 @@
+结果,家数,占比
+双 ISP，没有任何标记,73,81.1%
+AS Type 是 ISP，Company 是别家,8,8.9%
+AS Type 是 Hosting,4,4.4%
+AS Type 是 ISP，Company 为空,2,2.2%
+AS Type 是 Business 或 Government,2,2.2%
+双 ISP，但被标为 VPN,1,1.1%
