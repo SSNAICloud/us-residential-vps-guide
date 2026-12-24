@@ -1,10 +1,10 @@
 # 美国家宽 VPS 选购与核验指南：双 ISP、原生 IP、住宅 IP 怎么分，怎么查
 
-更新：2026-12-23
+更新：2026-12-24
 
 本指南讲三件事：怎么核验一个美国家宽 IP，怎么看网上的家宽 VPS 推荐和测评，下单前问商家什么。附 90 家美国宽带公司的 IP 抽查数据和一个查询脚本。
 
-维护者 [SSNAI Cloud](https://ssnaicloud.com/) 自己销售美国家宽 VPS。文中不做商家排名，涉及自家产品的内容只在最后一节。
+维护者 [SSN云（SSNAI Cloud）](https://ssnaicloud.com/) 自己销售美国家宽 VPS。文中不做商家排名，涉及自家产品的内容只在最后一节。
 
 **目录**
 
@@ -221,8 +221,8 @@ ARIN 登记  Example Retail, LLC（转指派，EXAMPLE-RETAIL）
 
 ## 维护者与许可
 
-本仓库由 SSNAI Cloud 维护。我们销售[美国弗吉尼亚 Verizon 线路的家宽 VPS](https://ssnaicloud.com/store/virginia-verizon)，交付标准以 ipinfo.io 为准，到手后可以用上面的脚本核验。
+本仓库由 SSN云 维护。我们销售[美国弗吉尼亚 Verizon 线路的家宽 VPS](https://ssnaicloud.com/store/virginia-verizon)，交付标准以 ipinfo.io 为准，到手后可以用上面的脚本核验。
 
-数据有误的，请在 SSNAI Cloud 网站提交工单告诉我们，附上查询日期和截图。
+数据有误的，请在 SSN云 网站提交工单告诉我们，附上查询日期和截图。
 
-文字和数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，引用请注明 SSNAI Cloud。脚本采用 [MIT](LICENSE) 许可。
+文字和数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，引用请注明 SSN云（SSNAI Cloud）。脚本采用 [MIT](LICENSE) 许可。
